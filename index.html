@@ -70,8 +70,11 @@ canvas{display:block;width:100%;height:100%;touch-action:none}
 <div class="section"><strong id="nextTitle">الخطوة التالية</strong><p id="nextText">سنضيف لاحقًا منافذ توصيل دقيقة، ومحاكاة تدفق وضغط أكثر تفصيلًا، واختبارات المنهج.</p></div>
 </aside>
 </main>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+</script>
 <script type="module">
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+import * as THREE from 'three';
 import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js';
 const stage=document.getElementById('stage');
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x0b1220);
